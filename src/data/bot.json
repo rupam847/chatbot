@@ -1,0 +1,42 @@
+[
+    {
+        "keywords": [
+            "hello",
+            "hi"
+        ],
+        "response": "Hello 👟 Welcome to our Shoe Store! How can I help you today?"
+    },
+    {
+        "keywords": [
+            "how are you",
+            "how are you doing",
+            "what's up",
+            "whats up"
+        ],
+        "response": "I'm doing well, thank you for asking! 👟 How can I assist you today?"
+    },
+    {
+        "keywords": [
+            "running shoes"
+        ],
+        "response": "We have Nike, Adidas, and Puma running shoes starting from $60."
+    },
+    {
+        "keywords": [
+            "price"
+        ],
+        "response": "Our shoes range from $40 to $200 depending on the brand."
+    },
+    {
+        "keywords": [
+            "size"
+        ],
+        "response": "We offer sizes from 6 to 12. What size are you looking for?"
+    },
+    {
+        "keywords": [
+            "delivery"
+        ],
+        "response": "We offer free delivery for orders above $100."
+    }
+]
