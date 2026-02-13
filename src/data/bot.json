@@ -19,13 +19,13 @@
         "keywords": [
             "shoes"
         ],
-        "response": "We have Nike, Adidas, and Puma running shoes starting from $60."
+        "response": "We have Nike, Adidas, and Puma running shoes starting from Rs 1500."
     },
     {
         "keywords": [
             "price"
         ],
-        "response": "Our shoes range from 1500 to 25000 depending on the brand."
+        "response": "Our shoes range from Rs 1500 to Rs 25000 depending on the brand."
     },
     {
         "keywords": [
@@ -38,5 +38,118 @@
             "delivery"
         ],
         "response": "We offer free delivery for orders above $100."
+    },
+    {
+        "keywords": [
+            "nike",
+            "nike shoes",
+            "nike running"
+        ],
+        "response": "Yes! We have Nike shoes available in running, casual, and sports styles. Would you like to see men’s or women’s?"
+    },
+    {
+        "keywords": [
+            "adidas",
+            "adidas shoes",
+            "adidas running"
+        ],
+        "response": "Adidas shoes are available in running, training, and lifestyle categories. Which one are you interested in?"
+    },
+    {
+        "keywords": [
+            "puma",
+            "puma shoes",
+            "puma running"
+        ],
+        "response": "Puma shoes are available in running, casual, and sports styles. What style do you prefer?"
+    },
+    {
+        "keywords": [
+            "running shoes",
+            "running",
+            "jogging shoes"
+        ],
+        "response": "Our running shoes start from Rs 1500 and go up to Rs 20000. Which brand do you prefer?"
+    },
+    {
+        "keywords": [
+            "casual shoes",
+            "casual",
+            "daily wear shoes"
+        ],
+        "response": "We have a wide range of casual shoes starting from Rs 1800. Would you like men’s or women’s?"
+    },
+    {
+        "keywords": [
+            "sports shoes",
+            "sports",
+            "gym shoes"
+        ],
+        "response": "Our sports shoes range from Rs 2000 to Rs 22000. What sport are you shopping for?"
+    },
+    {
+        "keywords": [
+            "payment",
+            "payment methods",
+            "cash",
+            "card"
+        ],
+        "response": "We accept Cash on Delivery, Credit/Debit cards, and UPI payments."
+    },
+    {
+        "keywords": [
+            "return",
+            "refund",
+            "exchange"
+        ],
+        "response": "We offer returns and exchanges within 7 days of delivery. Please keep the shoes unused and in original packaging."
+    },
+    {
+        "keywords": [
+            "warranty",
+            "guarantee",
+            "quality"
+        ],
+        "response": "All our shoes come with a 6-month warranty for manufacturing defects."
+    },
+    {
+        "keywords": [
+            "offer",
+            "discount",
+            "sale"
+        ],
+        "response": "We have seasonal discounts and offers. Would you like to know the current offers?"
+    },
+    {
+        "keywords": [
+            "tracking",
+            "order status",
+            "track my order"
+        ],
+        "response": "Please share your order ID and we will help you track your shipment."
+    },
+    {
+        "keywords": [
+            "support",
+            "help",
+            "customer care"
+        ],
+        "response": "You can reach our customer support at +91-XXXXXXXXXX or email us at support@shoestore.com"
+    },
+    {
+        "keywords": [
+            "men",
+            "mens shoes",
+            "for men"
+        ],
+        "response": "We have a great collection for men. What type of shoes are you looking for (running, casual, sports)?"
+    },
+    {
+        "keywords": [
+            "women",
+            "womens shoes",
+            "for women"
+        ],
+        "response": "We have a stylish collection for women. What style are you interested in (running, casual, sports)?"
     }
 ]
