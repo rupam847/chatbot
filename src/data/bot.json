@@ -17,7 +17,7 @@
     },
     {
         "keywords": [
-            "running shoes"
+            "shoes"
         ],
         "response": "We have Nike, Adidas, and Puma running shoes starting from $60."
     },
@@ -25,7 +25,7 @@
         "keywords": [
             "price"
         ],
-        "response": "Our shoes range from $40 to $200 depending on the brand."
+        "response": "Our shoes range from 1500 to 25000 depending on the brand."
     },
     {
         "keywords": [
